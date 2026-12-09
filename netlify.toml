@@ -1,0 +1,14 @@
+# Geo-block: content is removed from PornHub for Serbian viewers, so the
+# site serves the same "unavailable" notice instead of thumbnails/pages there.
+[[redirects]]
+  from = "/unavailable.html"
+  to = "/unavailable.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/unavailable.html"
+  status = 200
+  force = true
+  conditions = {Country = ["RS"]}
