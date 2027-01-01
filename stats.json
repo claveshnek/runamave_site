@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2027-01-01",
   "platforms": {
     "pornhub": {
-      "subs": 328027,
-      "views": 223739489
+      "subs": 333983,
+      "views": 230200249
     },
     "xvideos": {
-      "subs": 160961,
-      "views": 372654849
+      "subs": 163869,
+      "views": 387590942
     },
     "xhamster": {
       "subs": 144748,
-      "views": 414000000
+      "views": 457800000
     }
   },
   "total": {
-    "subs": 633736,
-    "views": 1010394338
+    "subs": 642600,
+    "views": 1075591191
   }
 }
